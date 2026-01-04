@@ -1,0 +1,68 @@
+# 가상 환경
+.venv/
+
+# VS Code 설정
+.vscode/
+
+# 캐시 및 컴파일 파일
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.pre-commit-config.yaml
+.mypy_cache/
+
+# 로그 및 임시 파일
+*.log
+*.tmp
+.src/logs/*
+
+# IDE 상속 파일
+*.sublime-project
+*.sublime-workspace
+
+# 테스트 폴더
+.src/tests/*
+
+# 데이터셋: ETTh1.csv만 추적
+dataset/*
+!dataset/ETTh1.csv
+
+# README.md를 제외한 모든 마크다운 파일 무시
+*.md
+!README.md
+
+# 배포 및 빌드 결과물
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 환경 변수 및 설정 파일
+.env
+.venv
+.secrets
+
+# OS 및 IDE 설정
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

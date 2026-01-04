@@ -1,0 +1,39 @@
+ETTh1:
+    train: [0, 12000]
+    valid: [12000, 16000]
+    test: [16000, 17420]
+
+ETTh2:
+    train: [0, 12000]
+    valid: [12000, 16000]
+    test: [16000, 17420]
+
+ETTm1:
+    train: [0, 50000]
+    valid: [50000, 60000]
+    test: [60000, 69680]
+
+ETTm2:
+    train: [0, 50000]
+    valid: [50000, 60000]
+    test: [60000, 69680]
+
+exchange_rate:
+    train: [0, 6000]
+    valid: [6000, 7000]
+    test: [7000, 7588]
+
+traffic:
+    train: [0, 12000]
+    valid: [12000, 14000]
+    test: [14000, 17544]
+
+electricity:
+    train: [0, 16000]
+    valid: [16000, 20000]
+    test: [20000, 26304]
+
+national_illness:
+    train: [0, 616]
+    valid: [616, 768]
+    test: [768, 966]
